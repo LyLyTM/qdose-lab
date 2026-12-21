@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qdose-lab"
+version = "0.1.0"
+description = "Exact-rational laboratory for quantile dose-response estimation via local ReLU least-squares weights (arXiv:2612.26083)"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["qdose_lab"]
